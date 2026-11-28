@@ -18,3 +18,4 @@ View your app in AI Studio: https://ai.studio/apps/df01b970-aa8b-4931-b546-0e31c
 2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
 3. Run the app:
    `npm run dev`
+Testing ForgeX GitHub Pull Request Analysis.
